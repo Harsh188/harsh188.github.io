@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": "ce015152a20d5e9717f0",
+  "revision": "66b2d73000154be7860a",
   "photoCount": 43,
-  "totalBytes": 40081725,
+  "totalBytes": 40235699,
   "photos": [
     {
       "source": "assets/a-little-wild.jpg",
@@ -319,11 +319,6 @@
       "sha256": "ba5549b6d73e41d6f87f74d53f22e44bcada9a492f1fd9790c83c43b7165c78a"
     },
     {
-      "url": "assets/ember-crown-home.jpg",
-      "bytes": 217693,
-      "sha256": "6b86d00f1c6bc76fdd02db3374c5d15c2bbec3d915295163efa9d3c2d619fdd0"
-    },
-    {
       "url": "assets/glowing-lanterns-preview.jpg",
       "bytes": 155024,
       "sha256": "440dda056a480ea8703c82cd7ef7c4310d6a6b9fb3c353d67f623b60f9ee39d1"
@@ -442,6 +437,16 @@
       "url": "assets/performative.jpg",
       "bytes": 732105,
       "sha256": "eab700d9a8dab16aebf22d94510bc619002dbbdfc638133516ace4648c0b633a"
+    },
+    {
+      "url": "assets/portrait-dsc07801-480.jpg",
+      "bytes": 79977,
+      "sha256": "b3bfa0b8f4055e8c1b08f82d068e8a39c304781d81491fcac13f8b607f2fb33b"
+    },
+    {
+      "url": "assets/portrait-dsc07801-960.jpg",
+      "bytes": 291689,
+      "sha256": "f6c75901cf2507e86e7e5191bb042780061d33576bb7efdcf6e9fbeadb60fa4d"
     },
     {
       "url": "assets/puffy-morning-preview.jpg",
@@ -595,13 +600,13 @@
     },
     {
       "url": "folio.css?v=20261031-offline",
-      "bytes": 10336,
-      "sha256": "306e63253479544226b8d935b321731278ad0e6cec88e8175d457fd3799a842f"
+      "bytes": 10311,
+      "sha256": "348e73ca84a238241ec85b4a32fa014df70223d595005f4690952b85239ed2ec"
     },
     {
-      "url": "folio.css?v=20261115-ember-crown",
-      "bytes": 10336,
-      "sha256": "306e63253479544226b8d935b321731278ad0e6cec88e8175d457fd3799a842f"
+      "url": "folio.css?v=20261228-portrait",
+      "bytes": 10311,
+      "sha256": "348e73ca84a238241ec85b4a32fa014df70223d595005f4690952b85239ed2ec"
     },
     {
       "url": "fonts/dm-sans-latin.woff2",
@@ -650,8 +655,8 @@
     },
     {
       "url": "index.html",
-      "bytes": 10172,
-      "sha256": "828a737118d12bac981eeb6fdb54773331920883f5d7046514da95a3d51156ac"
+      "bytes": 10223,
+      "sha256": "c353af2c1076ebf26a7afbffcc7803a872788abe13bfd798c45e42b1068521f8"
     },
     {
       "url": "photo-viewer.js?v=20261103-art-folio",

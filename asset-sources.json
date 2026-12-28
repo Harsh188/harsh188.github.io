@@ -263,5 +263,26 @@
       6179
     ],
     "note": "Deliberate4:5 crop from the final export, with headroom above curls and shoulder area retained.960px and480px responsive JPEGs; original ICC profile preserved."
+  },
+  "portfolio/assets/portrait-dsc07801.jpg": {
+    "source": "DSC07801.jpg",
+    "title": "Harshith Mohan Kumar",
+    "note": "Lightroom export for the homepage. Full framing and color profile preserved at 2400 px on the long edge. Private metadata removed from all three web copies.",
+    "sourceSha256": "0a3b22fa04533a3fd4f7dbcfbed9beb0bae7eb000f04515a317d58e4ddcfba93",
+    "publishedSha256": "e505e42389e735ca871d70b08f0e5a26b43626896356f11290d6710d0677ac53"
+  },
+  "portfolio/assets/portrait-dsc07801-960.jpg": {
+    "source": "DSC07801.jpg",
+    "title": "Harshith Mohan Kumar",
+    "note": "Responsive homepage portrait, 960 px wide. Full framing and color profile preserved.",
+    "sourceSha256": "0a3b22fa04533a3fd4f7dbcfbed9beb0bae7eb000f04515a317d58e4ddcfba93",
+    "publishedSha256": "f6c75901cf2507e86e7e5191bb042780061d33576bb7efdcf6e9fbeadb60fa4d"
+  },
+  "portfolio/assets/portrait-dsc07801-480.jpg": {
+    "source": "DSC07801.jpg",
+    "title": "Harshith Mohan Kumar",
+    "note": "Responsive homepage portrait, 480 px wide. Full framing and color profile preserved.",
+    "sourceSha256": "0a3b22fa04533a3fd4f7dbcfbed9beb0bae7eb000f04515a317d58e4ddcfba93",
+    "publishedSha256": "b3bfa0b8f4055e8c1b08f82d068e8a39c304781d81491fcac13f8b607f2fb33b"
   }
 }

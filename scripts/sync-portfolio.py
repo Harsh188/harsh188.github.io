@@ -64,6 +64,9 @@ class GalleryFiles(HTMLParser):
             self.urls.add(attrs['data-photo'])
         if tag == 'img' and attrs.get('src'):
             self.urls.add(attrs['src'])
+            for candidate in attrs.get('srcset', '').split(','):
+                if candidate.strip():
+                    self.urls.add(candidate.split()[0])
             if self.current_photo:
                 self.current_photo['preview'] = attrs['src']
                 self.photos.append(self.current_photo)
