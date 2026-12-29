@@ -239,7 +239,7 @@
     const info = document.createElement('details'); info.className = 'rating-info';
     const infoLabel = document.createElement('summary'); infoLabel.textContent = 'About ratings';
     const disclosure = document.createElement('p');
-    disclosure.textContent = 'Your favorites help choose the photographs on my Me page. No sign-in: a random browser ID remembers your votes, and a temporary IP hash limits rapid voting. An internet connection is needed to save.';
+    disclosure.textContent = 'Your ratings help choose the featured photos on Pictures and Me. A random browser ID remembers your votes without a sign-in, and a temporary IP hash limits rapid voting. An internet connection is needed to save.';
     info.append(infoLabel, disclosure);
     const buttons = Array.from({ length: 5 }, (_, index) => {
       const button = document.createElement('button'); button.type = 'button'; button.textContent = '☆'; button.setAttribute('role', 'radio');

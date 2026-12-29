@@ -36,7 +36,12 @@ body.pictures-page {
 .gallery-archive .photo-print button { background: transparent; }
 .gallery-archive .photo-print img { display: block; width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
 .gallery-archive figcaption { margin-top: 9px; color: var(--ink); font: 400 clamp(20px, 2vw, 27px)/1.15 var(--serif); letter-spacing: -.2px; }
-.gallery-archive figcaption time { display: block; margin-top: 5px; color: var(--muted); font: 400 11px/1.5 'DM Sans', Arial, sans-serif; letter-spacing: 0; }
+.gallery-archive figcaption time, .gallery-archive .selection-rating { display: block; margin-top: 5px; color: var(--muted); font: 400 11px/1.5 'DM Sans', Arial, sans-serif; letter-spacing: 0; }
+.pictures-page:not([data-gallery-view="selected"]) .selection-rating { display: none; }
+.pictures-page[data-gallery-view="selected"] figcaption:has(.selection-rating) time { display: inline; vertical-align: top; }
+.pictures-page[data-gallery-view="selected"] figcaption:has(.selection-rating) time::before { content: ''; display: block; margin-top: 5px; }
+.gallery-archive time + .selection-rating { display: inline-block; margin-top: 0; vertical-align: top; }
+.gallery-archive time + .selection-rating::before { content: '·'; margin: 0 7px; }
 .gallery-archive .frame-number { display: none; }
 .pictures-page .enlarge { width: 30px; height: 30px; background: #292b28bf; color: #f6f6f2; font-size: 18px; }
 /* Flatten collection wrappers in the edit and the archive, without cloning any photograph. */
@@ -45,14 +50,19 @@ body.pictures-page {
 .pictures-page:not([data-gallery-view="collections"]) .collection-frames,
 .pictures-page:not([data-gallery-view="collections"]) .photo-pair { display: contents; }
 .pictures-page:not([data-gallery-view="collections"]) .gallery-collection > summary { display: none; }
-/* The opening four frames use their original proportions in a deliberate 1.82:1 rhythm. */
-.pictures-page[data-gallery-view="selected"] .gallery-archive { grid-template-columns: minmax(0, 1.82fr) minmax(0, 1fr); gap: 30px 24px; }
-.pictures-page[data-gallery-view="selected"] .gallery-archive .photo-print:not([data-selected]),
-.pictures-page[data-gallery-view="selected"] .gallery-archive .photo-pair { display: none; }
+/* Keep the original four frames as the fallback while visitor favorites load. */
+.pictures-page[data-gallery-view="selected"] .gallery-archive { grid-template-columns: minmax(0, 1.82fr) minmax(0, 1fr); gap: 30px 24px; reading-flow: grid-rows; }
+.pictures-page[data-gallery-view="selected"] .gallery-archive .photo-print:not([data-selected]) { display: none; }
 .pictures-page[data-gallery-view="selected"] .photo-print[data-selected="1"] { order: 1; }
 .pictures-page[data-gallery-view="selected"] .photo-print[data-selected="2"] { order: 2; }
 .pictures-page[data-gallery-view="selected"] .photo-print[data-selected="3"] { order: 3; }
 .pictures-page[data-gallery-view="selected"] .photo-print[data-selected="4"] { order: 4; }
+@media (min-width: 551px) {
+  /* Break after rank two. Each pair shares a height without cropping either photo. */
+  .pictures-page[data-gallery-view="selected"] .gallery-archive:has(.selection-rating) { display: flex; flex-wrap: wrap; row-gap: 0; reading-flow: flex-visual; }
+  .pictures-page[data-gallery-view="selected"] .gallery-archive:has(.selection-rating)::after { content: ''; order: 2; flex: 0 0 100%; height: 30px; }
+  .pictures-page[data-gallery-view="selected"] .photo-print { flex: var(--photo-ratio, 1) 1 0; }
+}
 /* The full archive reads in capture-date order, with occasional breathing room for portrait frames. */
 .pictures-page[data-gallery-view="all"] .gallery-archive .photo-print[data-orientation="portrait"] { width: 80%; justify-self: center; }
 .pictures-page[data-gallery-view="all"] #rooted,
@@ -121,7 +131,7 @@ body.pictures-page {
   .pictures-page[data-gallery-view="selected"] .photo-print[data-selected="2"],
   .pictures-page[data-gallery-view="selected"] .photo-print[data-selected="4"] { width: 80%; justify-self: end; }
   .gallery-archive figcaption { font-size: 22px; }
-  .gallery-archive figcaption time { font-size: 10px; }
+  .gallery-archive figcaption time, .gallery-archive .selection-rating { font-size: 10px; }
   .pictures-page[data-gallery-view="all"] .gallery-archive .photo-print[data-orientation="portrait"] { width: 86%; justify-self: end; }
   .pictures-page[data-gallery-view="all"] #rooted,
   .pictures-page[data-gallery-view="all"] #moon-over-the-city,

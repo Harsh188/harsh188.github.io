@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "revision": "66b2d73000154be7860a",
+  "revision": "53ac2b03d8a20a91ce74",
   "photoCount": 43,
-  "totalBytes": 40235699,
+  "totalBytes": 40239889,
   "photos": [
     {
       "source": "assets/a-little-wild.jpg",
@@ -619,9 +619,9 @@
       "sha256": "d7157ad1851673258b7bf8b9d16654e90ca5f2d687aa0c71506d83266e0a20a2"
     },
     {
-      "url": "gallery-collections.js?v=20261103-art-folio",
-      "bytes": 2740,
-      "sha256": "11e8f00f341e3b3359a8b8ebd0906326841a225d6cc0bdf0031df94bedfd9cb4"
+      "url": "gallery-collections.js?v=20261229-favorites",
+      "bytes": 5833,
+      "sha256": "61cf51f6ae2c9b82a9c490844adfeedde079b02553a1fa3951f8e9ac400103a1"
     },
     {
       "url": "gallery-offline.js?v=20261031",
@@ -629,9 +629,9 @@
       "sha256": "722bf1ac4d62198b0e6a3f019da871fbf9e3000949dc4cfee3d7178ee94a11cb"
     },
     {
-      "url": "gallery-ratings.js?v=20261103-art-folio",
-      "bytes": 16452,
-      "sha256": "281ad97cd5af8fbeb7c52979e3d785a6e31bf5d89c0cc38a4245aba44827aa75"
+      "url": "gallery-ratings.js?v=20261229-favorites",
+      "bytes": 16465,
+      "sha256": "4bfd48382f061f288fa2a81d8cd27c0911cc25edc47ecfb5342c32f0c3400f5c"
     },
     {
       "url": "gallery-viewer.css?v=20261103-art-folio",
@@ -656,7 +656,7 @@
     {
       "url": "index.html",
       "bytes": 10223,
-      "sha256": "c353af2c1076ebf26a7afbffcc7803a872788abe13bfd798c45e42b1068521f8"
+      "sha256": "e3313b5059b63691a5349339a3319511f84811115943153f7ba40a2dcc30e0cd"
     },
     {
       "url": "photo-viewer.js?v=20261103-art-folio",
@@ -664,14 +664,14 @@
       "sha256": "5229f38af262622001054b2d3b548b5605f9bdff7ecce629efedb65d0474893f"
     },
     {
-      "url": "pictures-folio.css?v=20261103-art-folio",
-      "bytes": 11165,
-      "sha256": "5ee5f0ec1948327f281fa031797e13563b733c08d6e389d0b4661401fb43df74"
+      "url": "pictures-folio.css?v=20261229-favorites",
+      "bytes": 12249,
+      "sha256": "37ca1b5ca3c0951ca90453cb81ea0012da43c4cbf0d86869e6eb06eb171f9780"
     },
     {
       "url": "pictures.html",
       "bytes": 42812,
-      "sha256": "2ca6c44eafeda6eb478b300e394ef41901ccbd1460c16efb5518ff80c6be3f99"
+      "sha256": "45f7ff85899c1c44855b99f6172469219a1e38bc8204ffb5212e332973b3c1bc"
     },
     {
       "url": "ratings-config.js?v=20261103",
